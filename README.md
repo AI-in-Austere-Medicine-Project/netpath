@@ -4,10 +4,6 @@ Network path visualizer: traces the route to a host, enriches each hop with geol
 
 [Project site](https://ai-in-austere-medicine-project.github.io/pi-cloud-cdss/web/) · [Portal](https://cdss.arcanekg.com) · [Substack](https://aiamp.substack.com)
 
-🌍 A network path visualizer. `netpath` traces the route to a host, enriches
-every hop with geolocation and ASN/ISP data, and plots the real physical path
-your traffic takes on an interactive world map.
-
 Built for understanding satellite vs terrestrial routing.
 
 ## Features
@@ -48,7 +44,7 @@ Built for understanding satellite vs terrestrial routing.
 ## Installation
 
 ```bash
-git clone <repo-url> netpath
+git clone https://github.com/AI-in-Austere-Medicine-Project/netpath.git
 cd netpath
 python -m venv .venv
 source .venv/bin/activate
